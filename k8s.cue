@@ -9,7 +9,7 @@
 // these schemas for compile-time validation.  The primitives layer is used
 // by infrastructure manifests (Cilium, CSI, Gateway API).  The resources
 // layer is used by app manifests (namespace, PVC, configmap, httproute).
-package k8s
+package shared
 
 import "encoding/yaml"
 
