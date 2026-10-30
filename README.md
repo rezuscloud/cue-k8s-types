@@ -4,16 +4,7 @@ Shared CUE type definitions for Kubernetes manifests across RezusCloud IaC repos
 
 ## Usage
 
-This package is consumed as a **git submodule** in both `talos-iac` and `k8s-iac`:
-
-```
-manifest/
-├── shared/      # git submodule → rezuscloud/cue-k8s-types
-│   └── k8s.cue  # shared types
-├── defs/        # repo-specific extensions (talos-iac only)
-├── cue.mod/
-└── ...
-```
+This package is consumed as a **git submodule** in both `talos-iac` and `k8s-iac`
 
 Import in CUE files:
 
@@ -33,6 +24,3 @@ import k8s "rezus.cloud/k8s-manifests/shared"
 | **Resources** | `#Namespace`, `#HTTPRoute`, `#PVC`, `#ConfigMap`, `#Secret`, `#Kustomization` | App manifests (namespace, PVC, configmap, httproute) |
 | **Utilities** | `#GenerateYAMLDocs`, `#GenerateYAML` | Multi-document YAML generation |
 
-## Versioning
-
-Bump types here when Kubernetes APIs change. CI in both consuming repos validates that committed YAML matches CUE output.
